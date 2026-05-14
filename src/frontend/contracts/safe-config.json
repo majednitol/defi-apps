@@ -1,0 +1,20 @@
+{
+  "safeAddress": "0xbe66148c0323bB1CaD50998B40029a0FaE347F4f",
+  "owners": [
+    {
+      "address": "0xe1f1a5093254b350C55514f8b9DBb40b996170C0",
+      "name": "Admin (You)"
+    },
+    {
+      "address": "0x51627C91046fBe35cABEad198e450cB37F908f01",
+      "name": "Guardian 1",
+      "pk": "0x82f9eb1b1a8cb8c4fdb8ecb06b2f100c75c47f85edd0e2b4ef4f2b3d281ef46b"
+    },
+    {
+      "address": "0x28f941EE892a08014673c590aC4B499A8864fB7f",
+      "name": "Guardian 2",
+      "pk": "0x1aabd1dd21928caeb534d479fd17c63b55b2b3f45b849f16f12391b280a51614"
+    }
+  ],
+  "threshold": 2
+}
